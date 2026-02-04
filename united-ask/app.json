@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "United Ask",
+    "slug": "united-ask",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "unitedask",
+    "platforms": ["ios", "android"],
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0F1F"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0F1F"
+      }
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
